@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.11.0] - 2026-05-14
+Move back to using the `IdentityPython` pysaml2 repository as they have fixed the previous pysaml2,
+meaning we no longer need to support that forked repo.
+
 ## [0.10.0] - 2026-05-14
 Move to using `uktrade` forked pysaml2 repository due to lack of maintenance to
 the original `IdentityPython/pysaml2` repository.
