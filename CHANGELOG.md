@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.11.1] - 2026-05-14
+Recreate poetry.lock file to make reference to `IdentityPython/pysaml2` package, rather than
+`uktrade/pysaml2` forked repo.
+
 ## [0.11.0] - 2026-05-14
 Move back to using the `IdentityPython` pysaml2 repository as they have fixed the previous pysaml2,
 meaning we no longer need to support that forked repo.
